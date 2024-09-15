@@ -14,3 +14,4 @@ Server(intern) features:
 3. Database Connections Pool:
  - Restrain connections to 200
  - If no more connections are available, give the least busy connection
+4. Groups
