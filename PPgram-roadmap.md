@@ -19,7 +19,8 @@ Server(intern) features:
 3. Database Connections Pool:
  - Restrain connections to 200
  - If no more connections are available, give the least busy connection
-4. Groups
+4. Refactor messages
+5. SSL/TLS
 
 ## PPgram UI
 Planned features:
