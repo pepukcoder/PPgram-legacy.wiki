@@ -2,7 +2,7 @@
 
 This page is the main Roadmap for the whole PPgram project, including API and UI.
 
-### PPgram API:
+## PPgram API:
 
 API:
 * Last Seen online
@@ -15,3 +15,8 @@ Server(intern) features:
  - Restrain connections to 200
  - If no more connections are available, give the least busy connection
 4. Groups
+
+## PPgram UI
+Planned features:
+* Global errors and notifications handling
+* Custom mobile compatible dialog system 
