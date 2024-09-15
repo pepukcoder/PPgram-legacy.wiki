@@ -14,7 +14,7 @@ API:
 5. Pins(in PM and Groups)
 
 Server(intern) features:
-1. Move database from Cassandra to Scylla for the performance perpose
+1. Move database from Cassandra to Scylla for the performance purpose
 2. Max RAM size for session
 3. Database Connections Pool:
  - Restrain connections to 200
