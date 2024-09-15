@@ -42,6 +42,7 @@ Planned features:
 * More functional input field design (choose reply/attachment)
 * Advanced chat history UI 
 * Message manipulation (edit/delete etc.)
+* Profile page
 * Profile settings 
 * Group creation
 * Group settings
