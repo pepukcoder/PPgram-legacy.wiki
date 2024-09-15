@@ -21,6 +21,7 @@ Server(intern) features:
  - If no more connections are available, give the least busy connection
 4. Refactor messages
 5. SSL/TLS
+6. Subscribe every user in the group to one centralized Connection, which will relay every event in the chat to all of the users without traversing all sessions 
 
 ## PPgram UI
 Planned features:
