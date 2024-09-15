@@ -2,6 +2,16 @@
 
 This page is the main Roadmap for the whole PPgram project, including API and UI.
 
+## PPproto(low priority):
+1. Write the PPproto, which will be a protocol for simple usage of PPgram API:
+- The main purpose is to unite API and UI, so that any change in API won't cause any unnecessary changes on the client side
+- PPproto will be written purely in C/C++
+- It will provide easy-to-use wrappers for C# and Rust
+- It must be staticly compiled and linked
+- Automatic communication with PPgram API
+- It must provide all existing messages as Structs, without using any Json for the safety purpose
+- Automatic Optimization Features 
+
 ## PPgram API
 
 API:
