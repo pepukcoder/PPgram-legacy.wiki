@@ -5,8 +5,13 @@ This page is the main Roadmap for the whole PPgram project, including API and UI
 ## PPgram API
 
 API:
-* Last Seen online
-* Profile & Messages editing, deletion
+1. Last Seen online
+2. Profile & Messages editing, deletion
+3. Groups
+- Members
+- Info(photo, username)
+4. Profile & Groups descriptions(About Me)
+5. Pins(in PM and Groups)
 
 Server(intern) features:
 1. Move database from Cassandra to Scylla for the performance perpose
