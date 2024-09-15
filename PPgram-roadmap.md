@@ -37,3 +37,16 @@ Server(intern) features:
 Planned features:
 * Global errors and notifications handling
 * Custom mobile compatible dialog system 
+* Business logic migration
+* New messages design
+* More functional input field design (choose reply/attachment)
+* Advanced chat history UI 
+* Message manipulation (edit/delete etc.)
+* Profile settings 
+* Group creation
+* Group settings
+ 
+
+Other features:
+* Localization
+* Theming
