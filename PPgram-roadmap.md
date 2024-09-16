@@ -32,6 +32,7 @@ Server(intern) features:
 4. Refactor messages
 5. SSL/TLS
 6. Subscribe every user in the group to one centralized Connection, which will relay every event in the chat to all of the users without traversing all sessions 
+7. If user didn’t explicitly mark the previous messages as read, and sends a new one, all previous messages are marked as read
 
 ## PPgram UI
 Planned features:
