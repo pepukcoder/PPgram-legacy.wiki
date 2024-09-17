@@ -38,7 +38,8 @@ Server(intern) features:
 Planned features:
 - [x] Global errors and notifications handling
 - [x] Custom mobile compatible dialog system 
-- [x] Show hand poiner on buttons 
+- [x] Show hand poiner on buttons
+- [ ] Cross platform app file management
 - [ ] Business logic migration
 - [ ] New messages design
 - [ ] More functional input field design (choose reply/attachment)
