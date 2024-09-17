@@ -50,6 +50,7 @@ Planned features:
 * Group settings
  
 
-Other features:
+Low priority features:
 * Localization
 * Theming
+* Add color to dialog bittons
