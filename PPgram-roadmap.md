@@ -14,7 +14,6 @@ This page is the main Roadmap for the whole PPgram project, including API and UI
 
 ## PPgram API
 
-API:
 1. Last Seen online
 2. Profile & Messages editing, deletion
 3. Groups
@@ -38,10 +37,14 @@ Server(intern) features:
 Planned features:
 - [x] Global errors and notifications handling
 - [x] Custom mobile compatible dialog system 
-- [x] Show hand poiner on buttons
+- [x] Show hand pointer on buttons
+- [x] Customizable desktop layout
+- [ ] New messages design
+- [ ] Media UI support
 - [ ] Cross platform app file management
 - [ ] Business logic migration
 - [ ] New messages design
+- [ ] Text formatting support
 - [ ] More functional input field design (choose reply/attachment)
 - [ ] Advanced chat history UI 
 - [ ] Message manipulation (edit/delete etc.)
@@ -49,9 +52,17 @@ Planned features:
 - [ ] Profile settings 
 - [ ] Group creation
 - [ ] Group settings
- 
+- [ ] Side Panels
+- Customizable row
+- Show/Hide panels
+- [ ] Mobile UI
+
 
 Low priority features:
+* Profile cosmetics
+* UI Animations
 * Localization
 * Theming
-* Add color to dialog bittons
+* GIF/Emoji support
+* Voice messages support
+* Add color to dialog buttons
