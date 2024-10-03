@@ -45,10 +45,9 @@ Planned features:
 - Images (preview)
 - Open media internally
 - Image compression (low priority)
+- [ ] Text formatting support
 - [ ] Cross platform app file management
 - [ ] Business logic migration
-- [ ] New messages design
-- [ ] Text formatting support
 - [ ] More functional input field design (choose reply/attachment)
 - [ ] Advanced chat history UI 
 - [ ] Message manipulation (edit/delete etc.)
