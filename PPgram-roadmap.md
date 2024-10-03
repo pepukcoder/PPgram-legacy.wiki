@@ -41,6 +41,10 @@ Planned features:
 - [x] Customizable desktop layout
 - [ ] New messages design
 - [ ] Media UI support
+- Files
+- Images (preview)
+- Open media internally
+- Image compression (low priority)
 - [ ] Cross platform app file management
 - [ ] Business logic migration
 - [ ] New messages design
