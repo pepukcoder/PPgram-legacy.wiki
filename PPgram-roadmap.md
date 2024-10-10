@@ -40,15 +40,15 @@ Planned features:
 - [x] Custom mobile compatible dialog system 
 - [x] Show hand pointer on buttons
 - [x] Customizable desktop layout
-- [ ] New messages design
+- [x] Logic migration from old PPgram-desktop
+- [x] New messages design
 - [ ] Media UI support
-- Files
-- Images (preview)
-- Open media internally
-- Image compression (low priority)
+> - [x] Files
+> - [x] Images (preview)
+> - [ ] Open media internally
+> - [ ] Image compression (low priority)
 - [ ] Text formatting support
 - [ ] Cross platform app file management
-- [ ] Business logic migration
 - [ ] More functional input field design (choose reply/attachment)
 - [ ] Advanced chat history UI 
 - [ ] Message manipulation (edit/delete etc.)
@@ -57,8 +57,8 @@ Planned features:
 - [ ] Group creation
 - [ ] Group settings
 - [ ] Side Panels
-- Customizable row
-- Show/Hide panels
+> - Customizable row
+> - Show/Hide panels
 - [ ] Mobile UI
 
 
@@ -70,3 +70,8 @@ Low priority features:
 * GIF/Emoji support
 * Voice messages support
 * Add color to dialog buttons
+
+**VERY** long planned features:
+* Wall (Rename)
+* Calls (Video included)
+* Call groups 
