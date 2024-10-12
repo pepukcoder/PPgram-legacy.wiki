@@ -40,7 +40,6 @@ Planned features:
 - [x] Custom mobile compatible dialog system 
 - [x] Show hand pointer on buttons
 - [x] Customizable desktop layout
-- [x] Logic migration from old PPgram-desktop
 - [x] New messages design
 - [ ] Media UI support
 > - [x] Files
