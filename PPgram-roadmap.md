@@ -47,13 +47,13 @@ Planned features:
 > - [x] Images (preview)
 > - [ ] Open media internally
 > - [ ] Image compression (low priority)
-- [ ] Text formatting support
 - [ ] Cross platform app file management
 - [ ] More functional input field design (choose reply/attachment)
+- [ ] Text formatting support
 - [ ] Advanced chat history UI 
 - [ ] Message manipulation (edit/delete etc.)
 - [ ] Profile page
-- [ ] Profile settings 
+- [ ] Profile settings
 - [ ] Group creation
 - [ ] Group settings
 - [ ] Side Panels
