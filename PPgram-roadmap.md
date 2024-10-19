@@ -41,12 +41,12 @@ Planned features:
 - [x] Show hand pointer on buttons
 - [x] Customizable desktop layout
 - [x] New messages design
+- [x] Cross platform app file management
 - [ ] Media UI support
 > - [x] Files
 > - [x] Images (preview)
 > - [ ] Open media internally
 > - [ ] Image compression (low priority)
-- [ ] Cross platform app file management
 - [ ] More functional input field design (choose reply/attachment)
 - [ ] Text formatting support
 - [ ] Advanced chat history UI 
