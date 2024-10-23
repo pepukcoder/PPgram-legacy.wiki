@@ -41,6 +41,7 @@ Planned features:
 - [x] Show hand pointer on buttons
 - [x] Customizable desktop layout
 - [x] Cross platform app file management
+- [x] Search ui
 - [ ] Chatlist manipulation (new/delete)
 - [ ] New messages UI system
 - [ ] More functional input field design (choose reply/attachment)
