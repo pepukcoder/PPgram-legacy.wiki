@@ -62,6 +62,7 @@ Low priority features:
 * UI Animations
 * Localization
 * Theming
+* Complete hotkey support for linux
 * GIF/Emoji support
 * Voice messages support
 * Add color to dialog buttons
