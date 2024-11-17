@@ -42,11 +42,11 @@ Planned features:
 - [x] Customizable desktop layout
 - [x] Cross platform app file management
 - [x] Search ui
-- [ ] Chatlist manipulation (new/delete)
-- [ ] New messages UI system
-- [ ] More functional input field design (choose reply/attachment)
+- [x] New messages UI system
+- [x] More functional input field design (reply/edit/attachment)
+- [x] Message manipulation (reply/edit/delete etc.)
+- [ ] Chat manipulation (new/delete)
 - [ ] Text formatting support
-- [ ] Message manipulation (edit/delete etc.)
 - [ ] Profile page
 - [ ] Profile settings
 - [ ] Group creation
