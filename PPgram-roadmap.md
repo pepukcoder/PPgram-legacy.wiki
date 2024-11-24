@@ -35,7 +35,7 @@ Server(intern) features:
 8. photo and video preview generation
 
 ## PPgram UI
-Planned features:
+Current development:
 - [x] Global errors and notifications handling
 - [x] Custom mobile compatible dialog system 
 - [x] Show hand pointer on buttons
@@ -45,6 +45,7 @@ Planned features:
 - [x] New messages UI system
 - [x] More functional input field design (reply/edit/attachment)
 - [x] Message manipulation (reply/edit/delete etc.)
+- [x] File sending
 - [ ] Chat manipulation (new/delete)
 - [ ] Text formatting support
 - [ ] Profile page
