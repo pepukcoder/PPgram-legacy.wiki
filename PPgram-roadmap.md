@@ -46,6 +46,7 @@ Current development:
 - [x] More functional input field design (reply/edit/attachment)
 - [x] Message manipulation (reply/edit/delete etc.)
 - [x] File sending
+- [ ] Photo viewer
 - [ ] Chat manipulation (new/delete)
 - [ ] Text formatting support
 - [ ] Profile page
