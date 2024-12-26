@@ -53,10 +53,12 @@ Current development:
 - [ ] Profile settings
 - [ ] Group creation
 - [ ] Group settings
+- [ ] Message forwarding
 - [ ] Side Panels
 > - Customizable row
 > - Show/Hide panels
 - [ ] Mobile UI
+- [ ] QR auth
 
 
 Low priority features:
