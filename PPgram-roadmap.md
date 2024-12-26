@@ -58,7 +58,6 @@ Current development:
 > - Customizable row
 > - Show/Hide panels
 - [ ] Mobile UI
-- [ ] QR auth
 
 
 Low priority features:
@@ -70,6 +69,7 @@ Low priority features:
 * GIF/Emoji support
 * Voice messages support
 * Add color to dialog buttons
+* QR auth
 
 **VERY** long planned features:
 * Wall (Rename)
