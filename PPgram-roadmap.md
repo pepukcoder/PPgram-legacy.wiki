@@ -3,39 +3,16 @@
 This page is the main Roadmap for the whole PPgram project, including API and UI.
 
 ## PPgram API
-
-1. Last Seen online
-2. Profile & Messages editing, deletion
-3. Groups
-- Members
-- Info(photo, username)
-4. Profile & Groups descriptions(About Me)
-5. Pins(in PM and Groups)
-
-Server(intern) features:
-1. Move database from Cassandra to Scylla for the performance purpose
-2. Max RAM size for session
-3. Database Connections Pool:
- - Restrain connections to 200
- - If no more connections are available, give the least busy connection
-4. Refactor messages
-5. SSL/TLS
-6. Subscribe every user in the group to one centralized Connection, which will relay every event in the chat to all of the users without traversing all sessions 
-7. If user didn’t explicitly mark the previous messages as read, and sends a new one, all previous messages are automatically marked as read
-8. photo and video preview generation
+- [ ] Last Seen online
+- [ ] Group Members
+- [ ] Profile & Groups descriptions(About Me)
+- [ ] Pins(in PM and Groups)
+- [x] photo and video preview generation
+- [ ] Move database from Cassandra to Scylla for the performance purpose
+- [ ] SSL/TLS
 
 ## PPgram UI
 Current development:
-- [x] Global errors and notifications handling
-- [x] Custom mobile compatible dialog system 
-- [x] Show hand pointer on buttons
-- [x] Customizable desktop layout
-- [x] Cross platform app file management
-- [x] Search ui
-- [x] New messages UI system
-- [x] More functional input field design (reply/edit/attachment)
-- [x] Message manipulation (reply/edit/delete etc.)
-- [x] File sending
 - [ ] Photo viewer
 - [ ] Chat manipulation (new/delete)
 - [ ] Text formatting support
@@ -48,7 +25,6 @@ Current development:
 > - Customizable row
 > - Show/Hide panels
 - [ ] Mobile UI
-
 
 Low priority features:
 * Profile cosmetics
