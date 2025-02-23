@@ -13,12 +13,8 @@ This page is the main Roadmap for the whole PPgram project, including API and UI
 
 ## PPgram UI
 Current development:
-- [ ] Photo viewer
-- [ ] Chat manipulation (new/delete)
 - [ ] Text formatting support
 - [ ] Profile page
-- [ ] Profile settings
-- [ ] Group creation
 - [ ] Group settings
 - [ ] Message forwarding
 - [ ] Side Panels
