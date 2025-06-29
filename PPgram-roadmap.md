@@ -8,15 +8,14 @@ This page is the main Roadmap for the whole PPgram project, including API and UI
 - [ ] Profile & Groups descriptions(About Me)
 - [ ] Pins(in PM and Groups)
 - [x] photo and video preview generation
-- [ ] Move database from Cassandra to Scylla for the performance purpose
+- [x] Move database from Cassandra to Scylla for the performance purpose
 - [ ] SSL/TLS
 
 ## PPgram UI
 Current development:
-- [ ] Text formatting support
+- [ ] Message forwarding
 - [ ] Profile page
 - [ ] Group settings
-- [ ] Message forwarding
 - [ ] Side Panels
 > - Customizable row
 > - Show/Hide panels
